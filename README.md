@@ -7,13 +7,23 @@
 
 ## Overview
 
-This project demonstrates the deployment, security hardening, assessment, and validation of Red Hat Enterprise Linux systems using Department of Defense (DoD) security standards.
+This project demonstrates the deployment, security hardening,
+assessment, and validation of Red Hat Enterprise Linux systems
+using Department of Defense (DoD) security standards.
 
 ## Purpose
 
-The purpose of this project is to simulate the process of deploying and securing enterprise Linux systems within a defense-oriented environment. The lab focuses on implementing DISA STIG requirements, identifying security misconfigurations, remediating vulnerabilities, and validating system security without compromising operational functionality.
+The purpose of this project is to simulate the process of
+deploying and securing enterprise Linux systems within a
+defense-oriented environment. The lab focuses on implementing
+DISA STIG requirements, identifying security misconfigurations,
+remediating vulnerabilities, and validating system security
+without compromising operational functionality.
 
-This project also aims to develop hands-on experience in Linux systems integration, security compliance, configuration management, and automated operating system deployment while applying principles of the NIST Risk Management Framework (RMF).
+This project also aims to develop hands-on experience in Linux
+systems integration, security compliance, configuration
+management, and automated operating system deployment while
+applying principles of the NIST Risk Management Framework (RMF).
 
 ## Objectives
 
@@ -43,30 +53,60 @@ This project also aims to develop hands-on experience in Linux systems integrati
 
 ## Project Roadmap
 
-- [ ] Phase 1 — Environment Setup
-- [ ] Phase 2 — Baseline STIG Assessment
-- [ ] Phase 3 — Manual Security Remediation
-- [ ] Phase 4 — Compliance Validation
+- [x] Phase 1 — Environment Setup
+- [x] Phase 2 — Baseline STIG Assessment
+- [x] Phase 3 — Manual Security Remediation
+- [x] Phase 4 — Compliance Validation
 - [ ] Phase 5 — Ansible Automation
 - [ ] Phase 6 — Kickstart Deployment
 - [ ] Phase 7 — Final Documentation
 
 ## Compliance Results
 
-Results will be recorded following baseline assessment and remediation.
+The RHEL 9 system was assessed using OpenSCAP before and
+after automated and manual STIG remediation.
+
+The compliance score improved from **43.92% to 96.21%**,
+with a **94.89% reduction in failed security rules**.
 
 | Metric | Baseline | Hardened |
-|---|---|---|
-| Compliance score | TBD | TBD |
-| Passed controls | TBD | TBD |
-| Failed controls | TBD | TBD |
-| CAT I findings | TBD | TBD |
-| CAT II findings | TBD | TBD |
-| CAT III findings | TBD | TBD |
+|---|---:|---:|
+| Compliance Score | 43.92% | 96.21% |
+| Passed Rules | 168 | 415 |
+| Failed Rules | 274 | 14 |
+| High-Severity Findings | 13 | 1 |
+| Medium-Severity Findings | 237 | 8 |
+| Low-Severity Findings | 21 | 5 |
+| Not Checked | 10 | 10 |
+
+The baseline assessment also included three failed rules
+without an assigned severity.
+
+### Compliance Progress
+
+| Assessment | Score | Failed Rules |
+|---|---:|---:|
+| Baseline Assessment | 43.92% | 274 |
+| Automated Remediation | 94.46% | 19 |
+| Manual Remediation and Validation | 96.21% | 14 |
+
+### Final Compliance Assessment
+
+![Final Compliance Assessment](screenshots/phase-4/04-final-compliance.png)
+
+### Remaining Findings
+
+Remaining findings primarily involve FIPS configuration,
+SSH cryptographic requirements, filesystem partitioning,
+and system-specific security requirements.
+
+These findings require further remediation or manual
+evaluation.
 
 ## Risk Management Framework
 
-This lab explores technical activities associated with the NIST Risk Management Framework, particularly:
+This lab explores technical activities associated with the
+NIST Risk Management Framework, particularly:
 
 - **Implement:** Apply security controls and system hardening requirements.
 - **Assess:** Evaluate implemented controls through automated and manual assessments.
@@ -74,7 +114,9 @@ This lab explores technical activities associated with the NIST Risk Management 
 
 ## Disclaimer
 
-This project is an independent educational lab. It does not represent an officially authorized or certified DoD information system.
+This project is an independent educational lab. It does
+not represent an officially authorized or certified DoD
+information system.
 
 ## References
 
